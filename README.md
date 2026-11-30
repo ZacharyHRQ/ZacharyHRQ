@@ -1,33 +1,39 @@
 # Zachary Hong
 
-I build small, self-hosted tools that finish the job. Singapore.
+**Software engineer in Singapore.** I build the plumbing — ingestion, dedupe, ranking, alerting — and the small tools I kept wishing existed.
 
-Most of what I ship starts as a personal annoyance, gets scoped down hard, and ends up as something you can run in about a minute. Everything below links to something you can open and read, not an adjective.
+**Open to software engineering internships and new-grad roles.** · [zac.hong01@gmail.com](mailto:zac.hong01@gmail.com)
 
-## Flagship — [hireme](https://github.com/ZacharyHRQ/hiremepls)
+## Selected work
 
-A zero-cost pipeline that watches **400 company career pages** across **17 applicant-tracking systems** and pushes a Telegram alert the moment a relevant internship opens.
+### [hireme](https://github.com/ZacharyHRQ/hiremepls) — internship radar
 
-**[Browse the live board →](https://zacharyhrq.github.io/hiremepls/)** — the current snapshot, deployed to GitHub Pages.
+Watches **400 company career pages** across **17 applicant-tracking platforms** (Greenhouse, Lever, Ashby, Workday, SmartRecruiters…) and pushes a Telegram alert the moment a relevant role opens.
 
-- **One interface, many sources.** Fetcher modules for Greenhouse, Lever, Ashby, Workday, SmartRecruiters, Workable, Personio, Recruitee and more — adding a company is one line of config, not a new scraper.
-- **Runs itself.** `fetch → filter → dedupe → rank → notify` on a 15-minute GitHub Actions cron. No server, no database, no hosting bill: state lives in version-controlled JSON and the workflow commits its own snapshots back.
-- **Care where it counts.** Per-source failure isolation, flap-tolerant health alerts (three consecutive failures before it cries wolf), and a dry-run fallback when credentials are missing.
-- **Zero runtime dependencies.** Strict TypeScript run straight through `tsx`, 12 test files, and a dependency-free dashboard whose filter state is encoded in the URL so a search can be bookmarked.
+**→ [Live board](https://zacharyhrq.github.io/hiremepls/)** — filter by role, company, region, freshness and score, with filter state encoded in the URL.
+
+`TypeScript` · `GitHub Actions` · `zero runtime dependencies` · `12 test files`
+
+Runs unattended every 15 minutes with no server and no database: snapshots are committed back to the repo. A broken source is isolated and skipped rather than failing the run, and health alerts only fire after three consecutive failures.
+
+### [lex-agent](https://github.com/ZacharyHRQ/lex-agent) — legal research
+
+Parallel browser agents drive **24 Asia-Pacific court portals** that have no API. Results are normalized, deduplicated across jurisdictions and ranked into a precedent memo, with per-source status streamed to the UI while the agents work.
+
+`Next.js 16` · `Prisma + Postgres` · `TinyFish agents` · `OpenAI`
+
+### [-C](https://github.com/ZacharyHRQ/-C) — Chrome extension
+
+`⌘⇧C` copies the current tab's URL; `⌘⇧M` copies it as a Markdown link. No popup, no options page — a confirmation pill and nothing else. Manifest V3, Chrome 116+, using the `offscreen` API to write the clipboard.
+
+`TypeScript` · `Chrome MV3`
 
 ## Also shipped
 
-| Project | What it is | The part I'd want you to read |
-| :-- | :-- | :-- |
-| **[-C](https://github.com/ZacharyHRQ/-C)** | Chrome extension for copying the current tab | `⌘⇧C` copies the URL, `⌘⇧M` copies it as `[title](url)`. No popup, no options page — just a confirmation pill. The README documents the tradeoffs against the extension it reimplements. |
-| **[stars-checker](https://github.com/ZacharyHRQ/stars-checker)** | NTU STARS vacancy monitor | Polls course indexes for open slots and alerts when one frees up. Docker Compose one-liner, credentials via `.env`. |
-| **[spygame](https://github.com/ZacharyHRQ/spygame)** | Spy Edition Telegram bot | DM-only ledger and scoring engine — role state machine, private balances, CSV audit export. Python, aiogram 3, SQLite. |
+[stars-checker](https://github.com/ZacharyHRQ/stars-checker) — NTU STARS vacancy monitor with a Docker Compose setup. [spygame](https://github.com/ZacharyHRQ/spygame) — DM-only Telegram ledger bot on aiogram 3 and SQLite.
 
-## Right now
+## Stack
 
-- **[lex-agent](https://github.com/ZacharyHRQ/lex-agent)** — a legal research agent. Early, and its README still says `create-next-app`; fixing that is on the list.
-- Learning **Rust**, and reading more agent infrastructure than is strictly healthy.
-
-**Stack:** TypeScript and Python day to day; Next.js and Node for the web side; Go and Solidity from an earlier detour through smart contracts and zk.
+TypeScript and Python day to day. Next.js, Node, Postgres/Prisma, Docker and GitHub Actions around them. Go, and enough Rust to be dangerous.
 
 📫 [zac.hong01@gmail.com](mailto:zac.hong01@gmail.com) · [Telegram](https://t.me/intelluman) · [X](https://twitter.com/Crypt0N0mad)
