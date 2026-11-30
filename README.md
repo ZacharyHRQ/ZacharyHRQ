@@ -8,6 +8,8 @@ Most of what I ship starts as a personal annoyance, gets scoped down hard, and e
 
 A zero-cost pipeline that watches **400 company career pages** across **17 applicant-tracking systems** and pushes a Telegram alert the moment a relevant internship opens.
 
+**[Browse the live board →](https://zacharyhrq.github.io/hiremepls/)** — the current snapshot, deployed to GitHub Pages.
+
 - **One interface, many sources.** Fetcher modules for Greenhouse, Lever, Ashby, Workday, SmartRecruiters, Workable, Personio, Recruitee and more — adding a company is one line of config, not a new scraper.
 - **Runs itself.** `fetch → filter → dedupe → rank → notify` on a 15-minute GitHub Actions cron. No server, no database, no hosting bill: state lives in version-controlled JSON and the workflow commits its own snapshots back.
 - **Care where it counts.** Per-source failure isolation, flap-tolerant health alerts (three consecutive failures before it cries wolf), and a dry-run fallback when credentials are missing.
