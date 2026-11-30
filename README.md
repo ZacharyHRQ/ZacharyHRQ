@@ -1,39 +1,37 @@
 # Zachary Hong
 
-**Software engineer in Singapore.** I build the plumbing — ingestion, dedupe, ranking, alerting — and the small tools I kept wishing existed.
+Software engineer in Singapore. I build systems that fetch, filter, rank and alert, mostly in TypeScript and Python.
 
-**Open to software engineering internships and new-grad roles.** · [zac.hong01@gmail.com](mailto:zac.hong01@gmail.com)
+**Open to software engineering internships and new-grad roles.** [zac.hong01@gmail.com](mailto:zac.hong01@gmail.com)
 
 ## Selected work
 
-### [hireme](https://github.com/ZacharyHRQ/hiremepls) — internship radar
+### hireme
 
-Watches **400 company career pages** across **17 applicant-tracking platforms** (Greenhouse, Lever, Ashby, Workday, SmartRecruiters…) and pushes a Telegram alert the moment a relevant role opens.
+An internship radar. It watches 400 company career pages across 17 applicant-tracking platforms (Greenhouse, Lever, Ashby, Workday, SmartRecruiters) and sends a Telegram alert when a relevant role opens.
 
-**→ [Live board](https://zacharyhrq.github.io/hiremepls/)** — filter by role, company, region, freshness and score, with filter state encoded in the URL.
+The [live board](https://zacharyhrq.github.io/hiremepls/) filters by role, company, region, freshness and score, and keeps the filter state in the URL so a search can be bookmarked. The [code](https://github.com/ZacharyHRQ/hiremepls) shows how it runs every 15 minutes on GitHub Actions with no server and no database, committing its snapshots back to the repo. A source that breaks gets skipped instead of failing the run, and a health alert fires only after three consecutive failures.
 
-`TypeScript` · `GitHub Actions` · `zero runtime dependencies` · `12 test files`
+TypeScript, GitHub Actions, no runtime dependencies, 12 test files.
 
-Runs unattended every 15 minutes with no server and no database: snapshots are committed back to the repo. A broken source is isolated and skipped rather than failing the run, and health alerts only fire after three consecutive failures.
+### lex-agent
 
-### [lex-agent](https://github.com/ZacharyHRQ/lex-agent) — legal research
+Parallel browser agents drive 24 Asia-Pacific court portals that have no API. The results are normalized, deduplicated and ranked into a precedent memo, and per-source status streams to the UI while the agents work.
 
-Parallel browser agents drive **24 Asia-Pacific court portals** that have no API. Results are normalized, deduplicated across jurisdictions and ranked into a precedent memo, with per-source status streamed to the UI while the agents work.
+Next.js 16, Prisma, Postgres, TinyFish, OpenAI.
 
-`Next.js 16` · `Prisma + Postgres` · `TinyFish agents` · `OpenAI`
+### -C
 
-### [-C](https://github.com/ZacharyHRQ/-C) — Chrome extension
+A Chrome extension. Cmd+Shift+C copies the current tab's URL, and Cmd+Shift+M copies it as a Markdown link. There is no popup and no options page. A small confirmation pill appears after a successful copy. Manifest V3, Chrome 116+, using the offscreen API for clipboard writes.
 
-`⌘⇧C` copies the current tab's URL; `⌘⇧M` copies it as a Markdown link. No popup, no options page — a confirmation pill and nothing else. Manifest V3, Chrome 116+, using the `offscreen` API to write the clipboard.
-
-`TypeScript` · `Chrome MV3`
+TypeScript, Chrome MV3.
 
 ## Also shipped
 
-[stars-checker](https://github.com/ZacharyHRQ/stars-checker) — NTU STARS vacancy monitor with a Docker Compose setup. [spygame](https://github.com/ZacharyHRQ/spygame) — DM-only Telegram ledger bot on aiogram 3 and SQLite.
+stars-checker monitors NTU STARS course indexes for open slots, with a Docker Compose setup. spygame is a DM-only Telegram ledger bot built on aiogram 3 and SQLite.
 
 ## Stack
 
-TypeScript and Python day to day. Next.js, Node, Postgres/Prisma, Docker and GitHub Actions around them. Go, and enough Rust to be dangerous.
+TypeScript and Python most days, with Next.js, Node, Postgres and Docker around them. I also write some Go, and I am learning Rust.
 
-📫 [zac.hong01@gmail.com](mailto:zac.hong01@gmail.com) · [Telegram](https://t.me/intelluman) · [X](https://twitter.com/Crypt0N0mad)
+[zac.hong01@gmail.com](mailto:zac.hong01@gmail.com) | [Telegram](https://t.me/intelluman) | [X](https://twitter.com/Crypt0N0mad)
